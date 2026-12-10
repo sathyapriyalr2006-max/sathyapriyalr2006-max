@@ -63,14 +63,11 @@
 
 
 
-## 📈 Contribution Activity
 
-<p align="center">
-  <img
-    src="https://github-readme-activity-graph.vercel.app/graph?username=sathyapriyalr2006-max&bg_color=0d1117&color=38bdf8&line=8b5cf6&point=38bdf8&area=true&hide_border=true"
-    width="100%"
-  />
-</p>
+## 📅 My GitHub Contributions
+
+[![GitHub Contribution Calendar](https://ghchart.rshah.org/38bdf8/sathyapriyalr2006-max)](https://github.com/sathyapriyalr2006-max)
+
 
 
 ## 🌱 My Philosophy
