@@ -62,13 +62,16 @@
 ---
 
 
-## 🐍 Contribution Activity
+
+## 📈 Contribution Activity
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=sathyapriyalr2006-max&theme=tokyo-night&hide_border=true" width="100%"/>
+  <img
+    src="https://github-readme-activity-graph.vercel.app/graph?username=sathyapriyalr2006-max&bg_color=0d1117&color=38bdf8&line=8b5cf6&point=38bdf8&area=true&hide_border=true"
+    width="100%"
+  />
 </p>
 
----
 
 ## 🌱 My Philosophy
 
